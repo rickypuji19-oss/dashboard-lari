@@ -1,0 +1,25 @@
+name: Tarik lari dari Garmin
+on:
+  schedule:
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install fitdecode
+      - run: python scripts/garmin_sync.py
+        env:
+          GARMIN_API_KEY: ${{ secrets.GARMIN_API_KEY }}
+      - name: Simpan jika berubah
+        run: |
+          git config user.name "garmin-sync"
+          git config user.email "garmin-sync@users.noreply.github.com"
+          git add data/garmin.json
+          git diff --cached --quiet || (git commit -m "Data lari dari Garmin" && git push)
