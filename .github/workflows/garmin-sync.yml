@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: '0 0,12 * * *'
   workflow_dispatch:
+  push:
+    paths: ['scripts/garmin_sync.py']
 permissions:
   contents: write
 jobs:
