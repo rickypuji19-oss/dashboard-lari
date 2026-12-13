@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:16:32Z",
+ "updated": "2026-12-13T00:21:16Z",
  "activities": [
   {
    "date": "2026-11-21T06:35:11",
@@ -1056,6 +1056,116 @@
      "pace": 424,
      "hr": 161,
      "maxHr": 161
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13T05:16:19",
+   "title": "Bandung Running",
+   "distanceKm": 13.02,
+   "durationSec": 5782,
+   "avgHr": 156,
+   "maxHr": 171,
+   "calories": 920,
+   "elevationGain": 31,
+   "avgPower": 227,
+   "trainingEffect": 3.200000047683716,
+   "cadence": 178,
+   "verticalRatio": 9.4,
+   "verticalOscillation": 7.1,
+   "gct": 271,
+   "strideLength": 0.75,
+   "zonesSec": [
+    1605,
+    4170,
+    27,
+    0,
+    0
+   ],
+   "laps": [
+    {
+     "km": 1.0,
+     "pace": 440,
+     "hr": 140,
+     "maxHr": 154
+    },
+    {
+     "km": 1.0,
+     "pace": 428,
+     "hr": 150,
+     "maxHr": 158
+    },
+    {
+     "km": 1.0,
+     "pace": 444,
+     "hr": 150,
+     "maxHr": 153
+    },
+    {
+     "km": 1.0,
+     "pace": 443,
+     "hr": 154,
+     "maxHr": 157
+    },
+    {
+     "km": 1.0,
+     "pace": 448,
+     "hr": 155,
+     "maxHr": 161
+    },
+    {
+     "km": 1.0,
+     "pace": 434,
+     "hr": 157,
+     "maxHr": 161
+    },
+    {
+     "km": 1.0,
+     "pace": 437,
+     "hr": 159,
+     "maxHr": 163
+    },
+    {
+     "km": 1.0,
+     "pace": 435,
+     "hr": 161,
+     "maxHr": 163
+    },
+    {
+     "km": 1.0,
+     "pace": 440,
+     "hr": 160,
+     "maxHr": 165
+    },
+    {
+     "km": 1.0,
+     "pace": 439,
+     "hr": 162,
+     "maxHr": 167
+    },
+    {
+     "km": 1.0,
+     "pace": 454,
+     "hr": 162,
+     "maxHr": 166
+    },
+    {
+     "km": 1.0,
+     "pace": 455,
+     "hr": 162,
+     "maxHr": 169
+    },
+    {
+     "km": 1.0,
+     "pace": 477,
+     "hr": 162,
+     "maxHr": 171
+    },
+    {
+     "km": 0.02,
+     "pace": 482,
+     "hr": 160,
+     "maxHr": 160
     }
    ]
   }
