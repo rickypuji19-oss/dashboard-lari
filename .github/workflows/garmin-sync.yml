@@ -1,7 +1,7 @@
 name: Tarik lari dari Garmin
 on:
   schedule:
-    - cron: '0 */3 * * *'
+    - cron: '0 1,13 * * *'
   workflow_dispatch:
 permissions:
   contents: write
