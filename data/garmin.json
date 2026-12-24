@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:22:25Z",
+ "updated": "2026-12-24T03:58:11Z",
  "activities": [
   {
    "date": "2026-11-21T06:35:11",
@@ -1506,6 +1506,98 @@
      "pace": 425,
      "hr": 161,
      "maxHr": 162
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24T05:49:01",
+   "title": "Tempo Run WU 1,5 K Tempo 2k x 2 CD 1,5 K",
+   "distanceKm": 7.76,
+   "durationSec": 2975,
+   "avgHr": 167,
+   "maxHr": 185,
+   "calories": 559,
+   "elevationGain": 9,
+   "avgPower": 261,
+   "trainingEffect": 3.799999952316284,
+   "cadence": 176,
+   "verticalRatio": 8.7,
+   "verticalOscillation": 7.5,
+   "gct": 261,
+   "strideLength": 0.87,
+   "zonesSec": [
+    170,
+    1467,
+    775,
+    563,
+    0
+   ],
+   "laps": [
+    {
+     "km": 1.0,
+     "pace": 406,
+     "hr": 152,
+     "maxHr": 163
+    },
+    {
+     "km": 0.5,
+     "pace": 401,
+     "hr": 159,
+     "maxHr": 163
+    },
+    {
+     "km": 1.0,
+     "pace": 339,
+     "hr": 171,
+     "maxHr": 175
+    },
+    {
+     "km": 1.0,
+     "pace": 336,
+     "hr": 176,
+     "maxHr": 178
+    },
+    {
+     "km": 0.37,
+     "pace": 486,
+     "hr": 161,
+     "maxHr": 174
+    },
+    {
+     "km": 1.0,
+     "pace": 334,
+     "hr": 175,
+     "maxHr": 178
+    },
+    {
+     "km": 1.0,
+     "pace": 333,
+     "hr": 180,
+     "maxHr": 185
+    },
+    {
+     "km": 0.37,
+     "pace": 487,
+     "hr": 166,
+     "maxHr": 180
+    },
+    {
+     "km": 1.0,
+     "pace": 439,
+     "hr": 164,
+     "maxHr": 166
+    },
+    {
+     "km": 0.5,
+     "pace": 440,
+     "hr": 162,
+     "maxHr": 166
+    },
+    {
+     "km": 0.02,
+     "pace": 436,
+     "hr": 166,
+     "maxHr": 166
     }
    ]
   }
