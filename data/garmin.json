@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:01:38Z",
+ "updated": "2026-12-26T03:42:10Z",
  "activities": [
   {
    "date": "2026-11-21T06:35:11",
@@ -1598,6 +1598,158 @@
      "pace": 436,
      "hr": 166,
      "maxHr": 166
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26T05:48:45",
+   "title": "Tangerang Running",
+   "distanceKm": 20.27,
+   "durationSec": 8529,
+   "avgHr": 165,
+   "maxHr": 185,
+   "calories": 1474,
+   "elevationGain": 66,
+   "avgPower": 242,
+   "trainingEffect": 4.400000095367432,
+   "cadence": 179,
+   "verticalRatio": 9.2,
+   "verticalOscillation": 7.2,
+   "gct": 267,
+   "strideLength": 0.79,
+   "zonesSec": [
+    858,
+    3818,
+    3712,
+    166,
+    0
+   ],
+   "laps": [
+    {
+     "km": 1.0,
+     "pace": 423,
+     "hr": 143,
+     "maxHr": 151
+    },
+    {
+     "km": 1.0,
+     "pace": 404,
+     "hr": 153,
+     "maxHr": 156
+    },
+    {
+     "km": 1.0,
+     "pace": 399,
+     "hr": 155,
+     "maxHr": 158
+    },
+    {
+     "km": 1.0,
+     "pace": 406,
+     "hr": 157,
+     "maxHr": 162
+    },
+    {
+     "km": 1.0,
+     "pace": 407,
+     "hr": 159,
+     "maxHr": 163
+    },
+    {
+     "km": 1.0,
+     "pace": 406,
+     "hr": 161,
+     "maxHr": 164
+    },
+    {
+     "km": 1.0,
+     "pace": 419,
+     "hr": 162,
+     "maxHr": 164
+    },
+    {
+     "km": 1.0,
+     "pace": 410,
+     "hr": 164,
+     "maxHr": 167
+    },
+    {
+     "km": 1.0,
+     "pace": 417,
+     "hr": 165,
+     "maxHr": 168
+    },
+    {
+     "km": 1.0,
+     "pace": 422,
+     "hr": 168,
+     "maxHr": 172
+    },
+    {
+     "km": 1.0,
+     "pace": 412,
+     "hr": 170,
+     "maxHr": 172
+    },
+    {
+     "km": 1.0,
+     "pace": 408,
+     "hr": 169,
+     "maxHr": 172
+    },
+    {
+     "km": 1.0,
+     "pace": 415,
+     "hr": 168,
+     "maxHr": 180
+    },
+    {
+     "km": 1.0,
+     "pace": 416,
+     "hr": 172,
+     "maxHr": 175
+    },
+    {
+     "km": 1.0,
+     "pace": 428,
+     "hr": 172,
+     "maxHr": 176
+    },
+    {
+     "km": 1.0,
+     "pace": 433,
+     "hr": 174,
+     "maxHr": 177
+    },
+    {
+     "km": 1.0,
+     "pace": 446,
+     "hr": 173,
+     "maxHr": 181
+    },
+    {
+     "km": 1.0,
+     "pace": 440,
+     "hr": 172,
+     "maxHr": 175
+    },
+    {
+     "km": 1.0,
+     "pace": 437,
+     "hr": 174,
+     "maxHr": 185
+    },
+    {
+     "km": 1.0,
+     "pace": 457,
+     "hr": 169,
+     "maxHr": 179
+    },
+    {
+     "km": 0.27,
+     "pace": 462,
+     "hr": 172,
+     "maxHr": 174
     }
    ]
   }
