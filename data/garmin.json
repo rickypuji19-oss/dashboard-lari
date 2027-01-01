@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:12:43Z",
+ "updated": "2027-01-01T04:28:31Z",
  "activities": [
   {
    "date": "2026-11-21T06:35:11",
@@ -1812,6 +1812,158 @@
      "pace": 343,
      "hr": 164,
      "maxHr": 165
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01T06:08:54",
+   "title": "Bandung Running",
+   "distanceKm": 20.27,
+   "durationSec": 8712,
+   "avgHr": 164,
+   "maxHr": 182,
+   "calories": 1463,
+   "elevationGain": 76,
+   "avgPower": 237,
+   "trainingEffect": 4.199999809265137,
+   "cadence": 180,
+   "verticalRatio": 9.3,
+   "verticalOscillation": 7.2,
+   "gct": 268,
+   "strideLength": 0.77,
+   "zonesSec": [
+    1261,
+    4336,
+    2814,
+    328,
+    0
+   ],
+   "laps": [
+    {
+     "km": 1.0,
+     "pace": 442,
+     "hr": 140,
+     "maxHr": 150
+    },
+    {
+     "km": 1.0,
+     "pace": 433,
+     "hr": 148,
+     "maxHr": 160
+    },
+    {
+     "km": 1.0,
+     "pace": 428,
+     "hr": 153,
+     "maxHr": 158
+    },
+    {
+     "km": 1.0,
+     "pace": 421,
+     "hr": 155,
+     "maxHr": 159
+    },
+    {
+     "km": 1.0,
+     "pace": 425,
+     "hr": 158,
+     "maxHr": 163
+    },
+    {
+     "km": 1.0,
+     "pace": 418,
+     "hr": 158,
+     "maxHr": 165
+    },
+    {
+     "km": 1.0,
+     "pace": 413,
+     "hr": 161,
+     "maxHr": 166
+    },
+    {
+     "km": 1.0,
+     "pace": 417,
+     "hr": 163,
+     "maxHr": 167
+    },
+    {
+     "km": 1.0,
+     "pace": 439,
+     "hr": 166,
+     "maxHr": 169
+    },
+    {
+     "km": 1.0,
+     "pace": 480,
+     "hr": 167,
+     "maxHr": 171
+    },
+    {
+     "km": 1.0,
+     "pace": 435,
+     "hr": 162,
+     "maxHr": 171
+    },
+    {
+     "km": 1.0,
+     "pace": 437,
+     "hr": 168,
+     "maxHr": 172
+    },
+    {
+     "km": 1.0,
+     "pace": 420,
+     "hr": 163,
+     "maxHr": 168
+    },
+    {
+     "km": 1.0,
+     "pace": 428,
+     "hr": 166,
+     "maxHr": 173
+    },
+    {
+     "km": 1.0,
+     "pace": 435,
+     "hr": 169,
+     "maxHr": 174
+    },
+    {
+     "km": 1.0,
+     "pace": 438,
+     "hr": 173,
+     "maxHr": 178
+    },
+    {
+     "km": 1.0,
+     "pace": 429,
+     "hr": 171,
+     "maxHr": 178
+    },
+    {
+     "km": 1.0,
+     "pace": 416,
+     "hr": 173,
+     "maxHr": 181
+    },
+    {
+     "km": 1.0,
+     "pace": 416,
+     "hr": 175,
+     "maxHr": 179
+    },
+    {
+     "km": 1.0,
+     "pace": 420,
+     "hr": 176,
+     "maxHr": 180
+    },
+    {
+     "km": 0.28,
+     "pace": 430,
+     "hr": 178,
+     "maxHr": 182
     }
    ]
   }
